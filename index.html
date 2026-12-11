@@ -136,17 +136,17 @@
           
 	<div class="people-wrap">
   	  <div class="people portfolio-wrap">
-    	    <img src="assets/img/portfolio/2025_reasoning.png">
+    	    <img src="assets/img/portfolio/2026_coldcast.png">
 	      <div class="portfolio-links">
-                <a href="assets/img/portfolio/2025_reasoning.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="(a) Traditional forecasting paradigm: models are trained directly on the training set of forecast target signals, with forecasts for the temporally subsequent test set generated using the preceding context window. (b) Compositional reasoning forecasting paradigm: models are trained on basis function series that compose the ground truth signal, with forecasts for the temporally subsequent test set generated using the preceding context window."><i class="bx bx-plus"></i></a>
+                <a href="assets/img/portfolio/2026_coldcast.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="We introduce ColdCast, a cold-start forecasting benchmark spanning 5 domains and 140,000 series including news, books, games, fashion, and movies, enabling systematic evaluation under genuine cold-start conditions. Figure: demand trajectories aligned to release date (age 0) and normalized by peak. Solid = mean, dashed = median."><i class="bx bx-plus"></i></a>
                 <a href="#projects" title="More Details"><i class="bx bx-link"></i></a>
               </div>
           </div>
           <div class="content d-flex align-items-stretch">
             <div class="info">
               <div>
-                <h4>Zero-shot Forecasting Generalization</h4>
-                <p>Foundation models are trained on large, diverse datasets, raising a critical question for time series forecasting: do models generalize well because they learn underlying concepts of temporal dynamics, or do they simply memorize specific patterns seen during training? If those models rely on memorization, particularly in the form of time series pattern matching, it could lead to redundancy in the stored knowledge, parameter inefficiency, and possibly limit their ability to generalize well to out-of-distribution (OOD) data. A central challenge is to understand how forecasting models generalize, especially under OOD conditions, in order to design models with stronger generalization capabilities.</p>
+                <h4>Zero-shot / Cold-Start Forecasting</h4>
+                <p>Zero-shot forecasting applies a pretrained model to new time series without any fine-tuning. Cold-start forecasting predicts demand for new items, such as a just-released product, film or article, that have no history. This work studies how forecasters generalize in these settings to guide the design of more accurate models.</p>
               </div>
             </div>
           </div>
@@ -165,7 +165,7 @@
             <div class="info">
               <div>
                 <h4>Mechanistic Interpretability and Domain-Priors</h4>
-                <p>Time series foundation models are powerful predictors, but understanding why they work remains an open challenge. Mechanistic interpretability aims to reverse-engineer the internal representations these models learn, identifying which components encode meaningful temporal patterns, trends, or anomalies. Injecting domain priors into this process allows us to go further: rather than treating the model as a black box, we can align its internal structure with known concepts from a given field, such as public sentiment in finance or pharmacokinetics in healthcare. This enables practical capabilities like concept-steered forecasting, where a world event is translated into a concept vector that shifts model predictions at inference time, with no retraining required.</p>
+                <p>Time series foundation models predict well, but why they work is still unclear. Mechanistic interpretability reverse-engineers their internal representations to find which components encode temporal patterns such as trends or anomalies. Domain priors push this further by aligning those representations with known concepts from a field, such as public sentiment in finance or pharmacokinetics in healthcare. This enables concept-steered forecasting, where a world event becomes a concept vector that shifts predictions at inference time, with no retraining.</p>
               </div>
             </div>
           </div>
@@ -257,7 +257,7 @@
           <div class="people portfolio-wrap">
                 <img src="assets/img/portfolio/2026_coldcast.png">
               <div class="portfolio-links">
-                    <a href="assets/img/portfolio/2026_coldcast.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Age-aligned normalized demand trajectories across five cold-start forecasting datasets. Each product’s time series is aligned to its release date (age 0) and normalized by its peak value. Solid lines show the population mean; dashed lines show the median.."><i class="bx bx-plus"></i></a>
+                    <a href="assets/img/portfolio/2026_coldcast.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Age-aligned normalized demand trajectories across five cold-start forecasting datasets. Each product’s time series is aligned to its release date (age 0) and normalized by its peak value. Solid lines show the population mean; dashed lines show the median."><i class="bx bx-plus"></i></a>
                     <a href="https://www.amazon.science/publications/coldcast-a-benchmark-and-evaluation-of-foundation-models-for-cold-start-forecasting" target="_blank" title="More Details"><i class="bx bx-link"></i></a>
                   </div>
               </div>
