@@ -302,6 +302,26 @@ section {
   color: #050d18;
   font-style: normal;
 }
+.content .info .venue-tag {
+  display: inline-block;
+  margin: 0 0 8px 20px;
+  padding: 2px 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.6;
+  color: #149ddd;
+  border: 1px solid rgba(20, 157, 221, 0.45);
+  border-radius: 3px;
+  font-style: normal;
+  cursor: default;
+}
+.content .info .venue-tag.secondary {
+  color: #6c757d;
+  border-color: #ced4da;
+}
 .content .info h2 {
   padding: 0 0 0 20px;
   font-size: 15px;
@@ -620,3 +640,64 @@ section {
   }
 }
 
+/*--------------------------------------------------------------
+# Clean white theme (overrides the template colors above)
+--------------------------------------------------------------*/
+body { background: #fff; color: #1f2937; }
+a { color: #1d5f8a; }
+a:hover { color: #07435E; }
+
+/* Sidebar: white with a hairline divider instead of a dark panel */
+#header { background: #fff; border-right: 1px solid #e5e7eb; }
+#header .profile h1 a, #header .profile h1 a:hover { color: #111827; }
+#header .profile .social-links a {
+  background: transparent; color: #6b7280; border: 1px solid #e5e7eb;
+  padding: 7px 0;
+}
+#header .profile .social-links a:hover { background: #f3f4f6; color: #07435E; }
+.nav-menu a, .nav-menu a:focus { color: #4b5563; }
+.nav-menu a i, .nav-menu a:focus i { color: #9ca3af; }
+.nav-menu a:hover, .nav-menu .active, .nav-menu .active:focus, .nav-menu li:hover > a { color: #07435E; }
+.nav-menu a:hover i, .nav-menu .active i, .nav-menu .active:focus i, .nav-menu li:hover > a i { color: #07435E; }
+
+/* Sections: all white, separated by a thin rule */
+.section-bg { background: #fff; }
+section + section { border-top: 1px solid #f0f1f3; }
+.section-title h2 { color: #111827; }
+.section-title h2::after { background: #07435E; }
+
+/* Entries: no floating cards, full text visible, thin divider between items */
+.people-wrap { padding: 22px 0; border-bottom: 1px solid #f0f1f3; }
+.people-wrap:last-child { border-bottom: 0; }
+.people img { padding-bottom: 0; border: 1px solid #eef0f2; border-radius: 4px; }
+.content { padding-bottom: 0; }
+.content .info {
+  background: transparent; box-shadow: none;
+  height: auto; overflow: visible; padding: 0 0 0 12px;
+}
+.content .info h4 { color: #111827; }
+.content .info h1 { color: #6b7280; font-weight: 500; }
+.content .info p { color: #374151; }
+.portfolio .portfolio-wrap .portfolio-links a { background: rgba(7, 67, 94, 0.75); }
+.portfolio .portfolio-wrap .portfolio-links a:hover { background: rgba(7, 67, 94, 0.95); }
+#footer { background: #fff; border-top: 1px solid #f0f1f3; }
+#footer a { color: #9ca3af; }
+.content .info .venue-tag { color: #1d5f8a; border-color: rgba(29, 95, 138, 0.4); }
+.content .info .venue-tag.secondary { color: #6c757d; border-color: #ced4da; }
+
+/* Structure on white: light grey canvas, entries on white bordered cards */
+#main { background: #f5f6f8; }
+section + section { border-top: 0; }
+.people-wrap {
+  background: #fff;
+  border: 1px solid #e3e6ea;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.people-wrap:last-child { border-bottom: 1px solid #e3e6ea; }
+.people-wrap:hover { border-color: #c9d3dc; box-shadow: 0 2px 10px rgba(7, 67, 94, 0.06); }
+.people img { border: 0; }
+.content .info { padding-left: 16px; }
+.section-bg { background: transparent; }

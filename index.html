@@ -215,9 +215,11 @@
               <div class="content d-flex align-items-stretch">
                 <div class="info">
                   <div>
+                    <span class="venue-tag" title="Fifteenth International Conference on Learning Representations">ICLR 2027</span>
                     <h4>Scale-Invariant Training Losses for Time Series Foundation Models</h4>
             <h1>I. Stępka, W. Potosnak, K. G. Olivares, A. Dubrawski </h1>
-            <p>Time series foundation models (TSFMs) are trained across diverse datasets spanning varying frequencies, domains, and scales, but a subtle flaw arises when methods like Reversible Instance Normalization (ReVIN) reverse the scaling transform before computing the loss, what we call a scale-contaminated loss, causing high-scale series to dominate training. Computing the loss directly on scaled targets instead yields a scale-invariant loss: for any scale-equivariant scaler and residual loss homogeneous of degree p (including MSE, MAE, and Quantile Loss), we prove that arbitrary rescaling of training series leaves every mini-batch gradient and the full optimization trajectory unchanged. This fix requires only a one-line code change compatible with existing scaling pipelines.
+            <p>Time series foundation models (TSFMs) are trained across diverse datasets spanning varying frequencies, domains, and scales, but a subtle flaw arises when methods like Reversible Instance Normalization (ReVIN) reverse the scaling transform before computing the loss, what we call a scale-contaminated loss, causing high-scale series to dominate training. Computing the loss directly on scaled targets instead yields a scale-invariant loss: for any scale-equivariant scaler and residual loss homogeneous of degree p (including MSE, MAE, and Quantile Loss), we prove that arbitrary rescaling of training series leaves every mini-batch gradient and the full optimization trajectory unchanged.
+
             </p>
             <p>
                 <a href="https://arxiv.org/pdf/2610.07324" target="_blank">[Paper]&emsp;</a>
@@ -238,9 +240,10 @@
               <div class="content d-flex align-items-stretch">
                 <div class="info">
                   <div>
+                    <span class="venue-tag" title="Transactions on Machine Learning Research">TMLR 2026</span>
                     <h4>Forking-Sequences: Statistically and Computationally Efficient Multi-Horizon Forecasting with Reduced Volatility</h4>
             <h1>W. Potosnak, M. Wolff, R. Ma, M. Cao, T. Konstantinova, D. Efimov, M. W., Mahoney, B. Oreshkin, K. G. Olivares</h1>
-            <p>Unlike standard statistical and neural forecasting methods that treat each FCD independently, the forking-sequences method jointly encodes and decodes the entire time series across all FCDs. We formalize the forking-sequences approach and advocate for its broader adoption, demonstrating three key benefits: (i) reduced forecast volatility through ensembling; (ii) gradient variance reduction, improving the statistical efficiency of the training procedure; and (iii) improved inference computational efficiency. In Transactions of Machine Learning Research (TMLR).
+            <p>Unlike standard statistical and neural forecasting methods that treat each FCD independently, the forking-sequences method jointly encodes and decodes the entire time series across all FCDs. We formalize the forking-sequences approach and advocate for its broader adoption, demonstrating three key benefits: (i) reduced forecast volatility through ensembling; (ii) gradient variance reduction, improving the statistical efficiency of the training procedure; and (iii) improved inference computational efficiency.
             </p>
             <p>
                 <a href="https://arxiv.org/abs/2510.04487" target="_blank">[Paper]&emsp;</a>
@@ -264,6 +267,7 @@
               <div class="content d-flex align-items-stretch">
                 <div class="info">
                   <div>
+                    <span class="venue-tag secondary" title="NeurIPS 2026 Workshop">NeurIPS 2026 Workshop</span>
                     <h4>ColdCast: A Benchmark and Evaluation of Foundation Models for Cold-Start Forecasting</h4>
             <h1>W. Potosnak, S. Ramasubramanian, I. Deznabi, O. Entine, M. Cao, M. Mahoney, B. Oreshkin, D. Efimov </h1>
             <p>We introduce ColdCast, a cold-start forecasting benchmark spanning 5 domains and 140,000 series including news, books, games, fashion, and movies, enabling systematic evaluation under genuine cold-start conditions. Using ColdCast, we conduct an empirical study of zero-shot Time Series Foundation Models (TSFMs) and Prior-data Fitted Networks (PFNs) and baselines including population-level statistics.
@@ -288,6 +292,7 @@ dependencies and global linear attention to capture cross-channel information, c
               <div class="content d-flex align-items-stretch">
                 <div class="info">
                   <div>
+                    <span class="venue-tag secondary">Preprint</span>
                     <h4>MICA: Multivariate Infini Compressive Attention for Time Series Forecasting</h4>
             <h1>W. Potosnak, N. Żukowska, M. Wiliński, D. Howarth, I. Stępka, M. Goswami, A. Dubrawski </h1>
             <p>We propose Multivariate Infini Compressive Attention (MICA), an architectural design to extend channel-independent Transformers to channel-dependent forecasting. By adapting efficient attention techniques from the sequence dimension to the channel dimension, MICA adds a cross-channel attention mechanism to channel-independent backbones that scales linearly with channel count and context length.
@@ -312,9 +317,10 @@ dependencies and global linear attention to capture cross-channel information, c
               <div class="content d-flex align-items-stretch">
                 <div class="info">
                   <div>
+                    <span class="venue-tag" title="42nd International Conference on Machine Learning">ICML 2025</span>
                     <h4>Exploring Representations and Interventions in Time Series Foundation Models</h4>
             <h1>M. Wiliński, M. Goswami, W. Potosnak*, N. Żukowska*, A. Dubrawski</h1>
-            <p>Time series foundation models promise to be powerful tools for a wide range of applications. However, their internal representations and learned concepts are still not well understood. We explore the concepts learned by these models—such as periodicity and trends—and demonstrate how to steer these learned concepts by adjusting representations across layers, enabling the model to generate concept-informed predictions. In proceedings of the 42nd International Conference on Machine Learning (ICML).
+            <p>Time series foundation models promise to be powerful tools for a wide range of applications. However, their internal representations and learned concepts are still not well understood. We explore the concepts learned by these models—such as periodicity and trends—and demonstrate how to steer these learned concepts by adjusting representations across layers, enabling the model to generate concept-informed predictions.
             </p>
             <p>
                 <a href="https://arxiv.org/abs/2409.12915" target="_blank">[Paper]&emsp;</a>
@@ -336,9 +342,10 @@ dependencies and global linear attention to capture cross-channel information, c
               <div class="content d-flex align-items-stretch">
                 <div class="info">
                   <div>
+                    <span class="venue-tag" title="Conference on Health, Inference, and Learning">CHIL 2025</span>
                     <h4>Global Deep Forecasting with Patient-Specific Pharmacokinetics</h4>
             <h1>W. Potosnak, C. Challu, K. G. Olivares, K. A. Dufendach, A. Dubrawski</h1>
-            <p>We propose a novel hybrid global-local architecture and a model-agnostic encoder that informs deep learning models of patient-specific treatment effects, achieving significant accuracy improvements on large-scale simulated and real-world blood glucose datasets. Our PK encoder surpasses baselines by up to 16.4% on simulated data and 4.9% on real-world data for individual patients during critical events of severely high and low glucose levels. Additionally, our proposed hybrid global-local architecture outperforms patient-specific PK models by 15.8%, on average. In proceedings of the Conference on Health, Inference, and Learning (CHIL) 2025.
+            <p>We propose a novel hybrid global-local architecture and a model-agnostic encoder that informs deep learning models of patient-specific treatment effects, achieving significant accuracy improvements on large-scale simulated and real-world blood glucose datasets. Our PK encoder surpasses baselines by up to 16.4% on simulated data and 4.9% on real-world data for individual patients during critical events of severely high and low glucose levels. Additionally, our proposed hybrid global-local architecture outperforms patient-specific PK models by 15.8%, on average.
             </p>
             <p>
                 <a href="https://proceedings.mlr.press/v287/potosnak25a.html" target="_blank">[Paper]&emsp;</a>
@@ -360,6 +367,7 @@ dependencies and global linear attention to capture cross-channel information, c
               <div class="content d-flex align-items-stretch">
                 <div class="info">
                   <div>
+                    <span class="venue-tag secondary">Preprint</span>
                     <h4>Investigating Compositional Reasoning in Time Series Foundation Models</h4>
             <h1>W. Potosnak, C. Challu*, M. Goswami*, K. G. Olivares, M. Wiliński, N. Żukowska, A. Dubrawski</h1>
             <p>This work investigates whether Time Series Foundation Models (TSFMs) rely on memorization or possess compositional reasoning capabilities. Inspired by language modeling research, the study formally defines compositional reasoning in forecasting and evaluates 23 deep learning models on synthetic and real-world datasets. Through controlled experiments, the findings reveal how architectural design choices influence TSFMs' reasoning and generalization abilities.
@@ -384,9 +392,10 @@ dependencies and global linear attention to capture cross-channel information, c
               <div class="content d-flex align-items-stretch">
                 <div class="info">
                   <div>
+                    <span class="venue-tag secondary" title="Tackling Climate Change with Machine Learning workshop, ICLR 2024">ICLR 2024 Workshop</span>
                     <h4>Severe Wind Event Prediction with Multivariate Physics-Informed Deep Learning</h4>
             <h1>W. Potosnak, C. Challu, K. G. Olivares, J. K. Miller, A. Dubrawski</h1>
-            <p>Wind turbines combat climate change by generating clean energy, but their long-term effectiveness depends on minimizing maintenance costs due to damage from severe weather events, such as wind gusts. To address this, we propose a physics-informed deep learning model to better predict severe wind events and a multivariate time series extension. Presented at the Twelfth International Conference on Learning Representations (ICLR).
+            <p>Wind turbines combat climate change by generating clean energy, but their long-term effectiveness depends on minimizing maintenance costs due to damage from severe weather events, such as wind gusts. To address this, we propose a physics-informed deep learning model to better predict severe wind events and a multivariate time series extension.
             </p>
             <p>
                 <a href="https://s3.us-east-1.amazonaws.com/climate-change-ai/papers/iclr2024/75/paper.pdf" target="_blank">[Paper]&emsp;</a>
@@ -409,9 +418,10 @@ dependencies and global linear attention to capture cross-channel information, c
               <div class="content d-flex align-items-stretch">
                 <div class="info">
                   <div>
+                    <span class="venue-tag" title="Annals of Thoracic Surgery Short Reports">Ann. Thorac. Surg. Short Reports 2024</span>
                     <h4>Intraoperative Features Improve Model Risk Predictions Following Coronary Artery Bypass Grafting</h4>
             <h1>W. Potosnak, C. Nagpal, K. A. Dufendach, D. J. Kaczorowski, P. Yoon, J. Bonatti, J. K. Miller, A. Dubrawski</h1>
-            <p>Clinical risk assessment before cardiac surgery guides treatment decisions to reduce postoperative complications. This study aimed to evaluate if machine learning models trained on continuous parameters from intraoperative data can enhance risk prediction compared to the standard STS Risk Calculator for multiple CABG outcomes. Published in the Annals of Thoracic Surgery Short Reports.
+            <p>Clinical risk assessment before cardiac surgery guides treatment decisions to reduce postoperative complications. This study aimed to evaluate if machine learning models trained on continuous parameters from intraoperative data can enhance risk prediction compared to the standard STS Risk Calculator for multiple CABG outcomes.
             </p>
             <p>
                 <a href="https://www.annalsthoracicsurgeryshortrep.org/article/S2772-9931(24)00108-6/fulltext" target="_blank">[Paper]&emsp;</a>
@@ -433,9 +443,10 @@ gain insight into interventions that can help improve longevity for such groups.
               <div class="content d-flex align-items-stretch">
                 <div class="info">
                   <div>
+                    <span class="venue-tag" title="7th Machine Learning for Healthcare Conference">MLHC 2022</span>
                     <h4>auton-survival: an Open-Source Package for Regression, Counterfactual Estimation, Evaluation and Phenotyping with Censored Time-to-Event Data</h4>
             <h1>C. Nagpal, W. Potosnak, A. Dubrawski</h1>
-            <p>auton-survival is an open-source repository of tools for survival regression, adjustment in the presence of domain shift, counterfactual estimation, phenotyping for risk stratification as well as estimation of treatment effects with censored time-to-event data. In proceedings of the 7th Machine Learning for Healthcare Conference.
+            <p>auton-survival is an open-source repository of tools for survival regression, adjustment in the presence of domain shift, counterfactual estimation, phenotyping for risk stratification as well as estimation of treatment effects with censored time-to-event data.
             </p>
             <p>
                 <a href="https://static1.squarespace.com/static/59d5ac1780bd5ef9c396eda6/t/62ea91933208f43c33a1518c/1659539862390/auton_survival_cam_ready_final.pdf" target="_blank">[Paper]&emsp;</a>
@@ -458,9 +469,10 @@ gain insight into interventions that can help improve longevity for such groups.
               <div class="content d-flex align-items-stretch">
                 <div class="info">
                   <div>
+                    <span class="venue-tag secondary" title="Tackling Climate Change with Machine Learning workshop, NeurIPS 2020">NeurIPS 2020 Workshop</span>
                     <h4>Graph Neural Networks for Improved El Nino Forecasting</h4>
             <h1>S. Rühling Cachay, E. Erickson*, A. F. C., Bucker*, E. Pokropek*, W. Potosnak*, S. Osei, B. Lütjens.</h1>
-                    <p>We propose the application of spatiotemporal Graph Neural Networks (GNN) to forecast El Niño–Southern Oscillation (ENSO) at longer lead times with finer granularity and improved predictive skill than current state-of-the-art methods. Presented at the 2020 NeurIPS workshop, Tackling Climate Change with Machine Learning.</p>
+                    <p>We propose the application of spatiotemporal Graph Neural Networks (GNN) to forecast El Niño–Southern Oscillation (ENSO) at longer lead times with finer granularity and improved predictive skill than current state-of-the-art methods.</p>
             <p>
               <a href="https://s3.us-east-1.amazonaws.com/climate-change-ai/papers/neurips2020/86/paper.pdf" target="_blank">[Paper]&emsp;</a>
               <a href="https://www.climatechange.ai/papers/neurips2020/86#recording" target="_blank">[Recorded Talk]</a>
